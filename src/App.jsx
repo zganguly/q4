@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import UserForm from './UserForm'
 import ProductForm from './ProductForm'
+import AppHeader from './components/AppHeader'
 import './App.css'
 
 function App() {
@@ -8,6 +9,7 @@ function App() {
 
   return (
     <div className="app">
+      <AppHeader />
       <div className="form-switcher">
         <button
           className={`switch-button ${activeForm === 'user' ? 'active' : ''}`}

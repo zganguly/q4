@@ -1,7 +1,15 @@
 .app {
   min-height: 100vh;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  padding-top: 2rem;
+  background: var(--app-bg);
+  transition: background 0.3s ease;
+}
+
+[data-theme='light'] {
+  --app-bg: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+[data-theme='dark'] {
+  --app-bg: linear-gradient(135deg, #1e1b4b 0%, #312e81 100%);
 }
 
 .form-switcher {
@@ -9,27 +17,46 @@
   justify-content: center;
   gap: 1rem;
   margin-bottom: 2rem;
+  padding-top: 2rem;
 }
 
 .switch-button {
   padding: 0.75rem 2rem;
   font-size: 1rem;
   font-weight: 600;
-  border: 2px solid white;
+  border: 2px solid var(--switch-border);
   border-radius: 8px;
-  background-color: rgba(255, 255, 255, 0.2);
-  color: white;
+  background-color: var(--switch-bg);
+  color: var(--switch-text);
   cursor: pointer;
   transition: all 0.2s ease;
 }
 
 .switch-button:hover {
-  background-color: rgba(255, 255, 255, 0.3);
+  background-color: var(--switch-hover);
   transform: translateY(-2px);
 }
 
 .switch-button.active {
-  background-color: white;
-  color: #667eea;
+  background-color: var(--switch-active-bg);
+  color: var(--switch-active-text);
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+[data-theme='light'] {
+  --switch-border: white;
+  --switch-bg: rgba(255, 255, 255, 0.2);
+  --switch-text: white;
+  --switch-hover: rgba(255, 255, 255, 0.3);
+  --switch-active-bg: white;
+  --switch-active-text: #667eea;
+}
+
+[data-theme='dark'] {
+  --switch-border: rgba(255, 255, 255, 0.3);
+  --switch-bg: rgba(255, 255, 255, 0.1);
+  --switch-text: #f9fafb;
+  --switch-hover: rgba(255, 255, 255, 0.2);
+  --switch-active-bg: rgba(255, 255, 255, 0.9);
+  --switch-active-text: #312e81;
 }

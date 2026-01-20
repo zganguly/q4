@@ -1,0 +1,114 @@
+.state-demo {
+  background-color: var(--demo-bg);
+  color: var(--demo-text);
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin: 2rem auto;
+  max-width: 600px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.state-demo h3 {
+  margin-top: 0;
+  color: var(--demo-text);
+  border-bottom: 2px solid var(--demo-border);
+  padding-bottom: 0.5rem;
+}
+
+.state-section {
+  margin-bottom: 1.5rem;
+}
+
+.state-section h4 {
+  margin-bottom: 0.5rem;
+  color: var(--demo-text);
+}
+
+.user-details {
+  background-color: var(--demo-section-bg);
+  padding: 1rem;
+  border-radius: 6px;
+  margin-top: 0.5rem;
+}
+
+.user-details p {
+  margin: 0.5rem 0;
+}
+
+.no-user {
+  color: var(--demo-muted);
+  font-style: italic;
+}
+
+.notifications-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 0.5rem;
+}
+
+.notification-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  margin-bottom: 0.5rem;
+  border-radius: 4px;
+  background-color: var(--demo-section-bg);
+}
+
+.notification-item.success {
+  border-left: 3px solid #10b981;
+}
+
+.notification-item.error {
+  border-left: 3px solid #ef4444;
+}
+
+.notification-item.info {
+  border-left: 3px solid #3b82f6;
+}
+
+.notification-item.warning {
+  border-left: 3px solid #f59e0b;
+}
+
+.notification-time {
+  font-size: 0.75rem;
+  color: var(--demo-muted);
+}
+
+.demo-actions {
+  margin-top: 0.5rem;
+}
+
+.demo-button {
+  padding: 0.5rem 1rem;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.demo-button:hover {
+  background-color: #2563eb;
+  transform: translateY(-1px);
+}
+
+[data-theme='light'] {
+  --demo-bg: rgba(255, 255, 255, 0.95);
+  --demo-text: #1f2937;
+  --demo-border: #e5e7eb;
+  --demo-section-bg: #f9fafb;
+  --demo-muted: #6b7280;
+}
+
+[data-theme='dark'] {
+  --demo-bg: rgba(31, 41, 55, 0.95);
+  --demo-text: #f9fafb;
+  --demo-border: #4b5563;
+  --demo-section-bg: #374151;
+  --demo-muted: #9ca3af;
+}
